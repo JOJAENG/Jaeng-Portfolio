@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MY PORTFOLIO | AI Creator</title>
+  
+  <!-- 폰트 적용 (Nunito, Space Mono) -->
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,300;0,400;0,600;0,700;0,800;0,900;1,300&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet"/>
+  
+  <!-- 전용 스타일시트 분리 연결 -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- Custom Cursor Elements -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">
+    <div class="nav-logo-icon">J</div>
+    <span>Portfolio</span>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#hero">Home</a></li>
+    <li><a href="#about">About Me</a></li>
+    <li><a href="#process">How I work</a></li>
+    <li><a href="#works">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg">
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+  </div>
+  
+  <div class="hero-label">AI Creator & Video Editor</div>
+  <h1 class="hero-title">
+    <span class="wrap">VIDEO<br>PORTFOLIO</span>
+  </h1>
+  <div class="hero-sub">
+    <p class="hero-desc">AI 모션그래픽 생성 툴과 전문적인 영상 편집 기술의 조화로<br>
+    한계를 뛰어넘는 시각적 스토리텔링을 상상에서 현실로 구현합니다.</p>
+  </div>
+  <div class="hero-scroll"><div class="scroll-line"></div><span>Scroll Down</span></div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-wrap">
+  <div class="marquee-track">
+    <div class="marquee-item">Video Editing <span class="dot"></span></div>
+    <div class="marquee-item">After Effects <span class="dot"></span></div>
+    <div class="marquee-item">Premiere Pro <span class="dot"></span></div>
+    <div class="marquee-item">AI Generation <span class="dot"></span></div>
+    <div class="marquee-item">Midjourney <span class="dot"></span></div>
+    <div class="marquee-item">Motion Graphics <span class="dot"></span></div>
+    <div class="marquee-item">Video Editing <span class="dot"></span></div>
+    <div class="marquee-item">After Effects <span class="dot"></span></div>
+    <div class="marquee-item">Premiere Pro <span class="dot"></span></div>
+    <div class="marquee-item">AI Generation <span class="dot"></span></div>
+    <div class="marquee-item">Midjourney <span class="dot"></span></div>
+    <div class="marquee-item">Motion Graphics <span class="dot"></span></div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about" style="border-bottom: 1px solid var(--border); display: flex; flex-direction: column; align-items: center; text-align: center;">
+  <div class="reveal">
+    <h2 class="section-title"><span class="italic">ABOUT ME</span></h2>
+  </div>
+  <div class="reveal" style="max-width: 800px; margin-left: auto; margin-right: auto;">
+    <h3 style="font-family:'Nunito',sans-serif; font-size: 28px; font-weight: 800; color: var(--text); margin-bottom: 24px; line-height: 1.4;">상상을 현실로 만드는<br>영상 크리에이터 조재영입니다.</h3>
+    <p style="font-size: 16px; color: var(--muted); line-height: 1.8; word-break: keep-all;">
+      저는 주로 <strong>영상 편집 및 AI 영상 제작</strong>에 주력하고 있습니다. 기획 단계의 아이디어를 최신 AI 에셋 생성과 리드미컬한 컷편집을 통해 트렌디하고 감각적인 완성작으로 구현해 냅니다.<br><br>
+      작업을 진행하며 가장 중요하게 생각하는 것은 <strong>클라이언트와의 약속</strong>과 <strong>최상의 퀄리티</strong>입니다. 어떠한 프로젝트든 마감 기한을 철저히 지키며, 클라이언트가 100% 만족할 수 있는 최고의 퀄리티를 끌어올리기 위해 마지막 1프레임까지 끊임없이 고민하여 제작합니다.
+    </p>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section id="process">
+  <h2 class="section-title reveal" style="margin-bottom: 140px;"><span class="italic">HOW I WORK</span></h2>
+  <div class="process-list">
+    <div class="process-item reveal"><div class="process-num">01</div><div class="process-name">기획 및 콘셉트</div><div class="process-desc">영상의 목적과 타겟 시청자를 세밀히 분석하여 스토리라인과 시각적 방향성(Moodboard)을 설계합니다.</div></div>
+    <div class="process-item reveal" style="transition-delay:.1s"><div class="process-num">02</div><div class="process-name">AI 에셋 생성 & 촬영</div><div class="process-desc">정교한 프롬프트 엔지니어링을 통해 Midjourney, Kling 등으로 고화질 그래픽과 영상 소스를 커스텀 생성합니다.</div></div>
+    <div class="process-item reveal" style="transition-delay:.2s"><div class="process-num">03</div><div class="process-name">영상 편집 & 모션 합성</div><div class="process-desc">Premiere Pro와 After Effects를 연계하여 동적인 컷 편집, 카메라 워크, 2D/3D 모션 이펙트를 합성합니다.</div></div>
+    <div class="process-item reveal" style="transition-delay:.3s"><div class="process-num">04</div><div class="process-name">사운드 & 컬러 그레이딩</div><div class="process-desc">영상의 몰입력을 극대화하기 위해 BGM, 효과음을 믹싱하고 의도에 맞는 색보정(Color Grading)을 거쳐 최종 렌더링합니다.</div></div>
+  </div>
+</section>
+
+
+
+<!-- WORKS -->
+<section id="works">
+  <div class="works-header reveal">
+    <div>
+      <h2 class="section-title" style="margin-bottom:0"><span class="italic">PROJECTS</span></h2>
+    </div>
+  </div>
+
+  <div class="portfolio-tabs reveal">
+    <button class="tab-btn active">Video Edit</button>
+  </div>
+  
+  <div class="works-grid reveal" id="worksGrid">
+    
+    <!-- Project 01 -->
+    <a class="work-card" href="https://youtu.be/2QxVs5Pmwz0" target="_blank" rel="noopener">
+      <div class="work-img-wrap">
+        <img class="work-thumb" src="https://img.youtube.com/vi/2QxVs5Pmwz0/maxresdefault.jpg" onerror="this.src='https://img.youtube.com/vi/2QxVs5Pmwz0/hqdefault.jpg'" alt="Project 01 thumbnail"/>
+        <div class="play-overlay">
+          <div class="play-btn">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" style="margin-left: 4px;">
+              <path d="M8 5v14l11-7z"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+      <div class="work-info">
+        <div class="work-tags">
+          <span class="tag-pill">Premiere Pro</span>
+        </div>
+        <h3 class="work-title-el">컷편집 뮤직비디오</h3>
+        <p class="work-desc">즐겨 듣던 노래를 잘 어울리는 탑건 영화의 장면들을 컷편집하여 리듬감 있게 뮤직비디오를 제작하였습니다.</p>
+      </div>
+    </a>
+
+    <!-- Project 02 -->
+    <a class="work-card" href="https://youtu.be/7-QJbDgp2yY" target="_blank" rel="noopener">
+      <div class="work-img-wrap">
+        <img class="work-thumb" src="https://img.youtube.com/vi/7-QJbDgp2yY/maxresdefault.jpg" onerror="this.src='https://img.youtube.com/vi/7-QJbDgp2yY/hqdefault.jpg'" alt="Project 02 thumbnail"/>
+        <div class="play-overlay">
+          <div class="play-btn"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" style="margin-left: 4px;"><path d="M8 5v14l11-7z"/></svg></div>
+        </div>
+      </div>
+      <div class="work-info">
+        <div class="work-tags"><span class="tag-pill">Premiere Pro</span><span class="tag-pill">After Effects</span></div>
+        <h3 class="work-title-el">키네틱 타이포그래피 영상</h3>
+        <p class="work-desc">키네틱 타이포를 좋아하는 가수들의 노래로 저만의 스타일로 편집해 보았습니다.</p>
+      </div>
+    </a>
+
+    <!-- Project 03 -->
+    <a class="work-card" href="https://youtu.be/k3NCoslhENc" target="_blank" rel="noopener">
+      <div class="work-img-wrap">
+        <img class="work-thumb" src="https://img.youtube.com/vi/k3NCoslhENc/maxresdefault.jpg" onerror="this.src='https://img.youtube.com/vi/k3NCoslhENc/hqdefault.jpg'" alt="Project 03 thumbnail"/>
+        <div class="play-overlay">
+          <div class="play-btn"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" style="margin-left: 4px;"><path d="M8 5v14l11-7z"/></svg></div>
+        </div>
+      </div>
+      <div class="work-info">
+        <div class="work-tags"><span class="tag-pill">After Effects</span></div>
+        <h3 class="work-title-el">네이버페이 모션그래픽</h3>
+        <p class="work-desc">모션그래픽 연습을 위해, 네이버페이 광고를 만들 듯 영상을 제작해보았습니다.</p>
+      </div>
+    </a>
+  </div>
+
+  <div class="portfolio-tabs reveal" style="margin-top: 60px;">
+    <button class="tab-btn active">AI Video Create</button>
+  </div>
+  
+  <div class="works-grid reveal" style="grid-template-columns: repeat(2, 1fr);">
+    <!-- Project 04 -->
+    <a class="work-card" href="https://youtu.be/4kt4GO1K2xA" target="_blank" rel="noopener">
+      <div class="work-img-wrap">
+        <img class="work-thumb" src="https://img.youtube.com/vi/4kt4GO1K2xA/maxresdefault.jpg" onerror="this.src='https://img.youtube.com/vi/4kt4GO1K2xA/hqdefault.jpg'" alt="Project 04 thumbnail"/>
+        <div class="play-overlay">
+          <div class="play-btn"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" style="margin-left: 4px;"><path d="M8 5v14l11-7z"/></svg></div>
+        </div>
+      </div>
+      <div class="work-info">
+        <div class="work-tags">
+          <span class="tag-pill">Premiere Pro</span>
+          <span class="tag-pill">After Effects</span>
+          <span class="tag-pill">Midjourney</span>
+          <span class="tag-pill">Nanobanana Pro</span>
+        </div>
+        <h3 class="work-title-el">Dr.G AI 광고 영상</h3>
+        <p class="work-desc">생성형 AI를 활용하여 Dr.G의 제품을 광고하는 영상을 제작해보았습니다.</p>
+      </div>
+    </a>
+    
+    <!-- Project 05 -->
+    <a class="work-card" href="https://youtu.be/aMWAlAoIOco" target="_blank" rel="noopener">
+      <div class="work-img-wrap">
+        <img class="work-thumb" src="https://img.youtube.com/vi/aMWAlAoIOco/maxresdefault.jpg" onerror="this.src='https://img.youtube.com/vi/aMWAlAoIOco/hqdefault.jpg'" alt="Project 05 thumbnail"/>
+        <div class="play-overlay">
+          <div class="play-btn"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" style="margin-left: 4px;"><path d="M8 5v14l11-7z"/></svg></div>
+        </div>
+      </div>
+      <div class="work-info">
+        <div class="work-tags">
+          <span class="tag-pill">Premiere Pro</span>
+          <span class="tag-pill">After Effects</span>
+          <span class="tag-pill">Midjourney</span>
+          <span class="tag-pill">Nanobanana Pro</span>
+          <span class="tag-pill">Kling</span>
+        </div>
+        <h3 class="work-title-el">매경미디어 AI 영상 공모전</h3>
+        <p class="work-desc">매경미디어에서 주최한 공모전 참여를 위해 저를 포함한 3인의 인원으로 협업하여 AI 영상을 제작했습니다.</p>
+      </div>
+    </a>
+
+    <!-- Project 06 -->
+    <a class="work-card" href="https://youtu.be/9f121Y02L4s" target="_blank" rel="noopener">
+      <div class="work-img-wrap">
+        <img class="work-thumb" src="https://img.youtube.com/vi/9f121Y02L4s/maxresdefault.jpg" onerror="this.src='https://img.youtube.com/vi/9f121Y02L4s/hqdefault.jpg'" alt="Project 06 thumbnail"/>
+        <div class="play-overlay">
+          <div class="play-btn"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" style="margin-left: 4px;"><path d="M8 5v14l11-7z"/></svg></div>
+        </div>
+      </div>
+      <div class="work-info">
+        <div class="work-tags">
+          <span class="tag-pill">Premiere Pro</span>
+          <span class="tag-pill">After Effects</span>
+          <span class="tag-pill">Nanobanana Pro</span>
+          <span class="tag-pill">Kling</span>
+          <span class="tag-pill">Veo</span>
+          <span class="tag-pill">WAN</span>
+        </div>
+        <h3 class="work-title-el">경기관광공사 AI 영상 공모전 출품작</h3>
+        <p class="work-desc">저를 포함한 4명의 팀원과 함께 협업하여, 경기관광공사 AI 영상 공모전을 위한 DMZ 홍보 영상을 생성형 AI를 활용해 제작하였습니다.</p>
+      </div>
+    </a>
+
+    <!-- Project 07 -->
+    <a class="work-card" href="https://youtu.be/UjxQREqk0cU" target="_blank" rel="noopener">
+      <div class="work-img-wrap">
+        <img class="work-thumb" src="https://img.youtube.com/vi/UjxQREqk0cU/maxresdefault.jpg" onerror="this.src='https://img.youtube.com/vi/UjxQREqk0cU/hqdefault.jpg'" alt="Project 07 thumbnail"/>
+        <div class="play-overlay">
+          <div class="play-btn"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" style="margin-left: 4px;"><path d="M8 5v14l11-7z"/></svg></div>
+        </div>
+      </div>
+      <div class="work-info">
+        <div class="work-tags">
+          <span class="tag-pill">Premiere Pro</span>
+          <span class="tag-pill">After Effects</span>
+          <span class="tag-pill">Nanobanana Pro</span>
+          <span class="tag-pill">Kling</span>
+          <span class="tag-pill">Veo</span>
+          <span class="tag-pill">WAN</span>
+          <span class="tag-pill" style="color: var(--accent); border-color: var(--accent); font-weight: 700;">입선작품</span>
+        </div>
+        <h3 class="work-title-el">경기관광공사 AI 영상 공모전 출품작</h3>
+        <p class="work-desc">저를 포함한 4명의 팀원과 함께 협업하여, 경기관광공사 AI 영상 공모전을 위한 경기MICE 홍보 영상을 생성형 AI를 활용해 제작하였습니다.</p>
+      </div>
+    </a>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="contact-bg-circle"></div>
+  <div class="contact-inner">
+    <div class="reveal">
+      <h1 class="contact-big"><span class="wrap">THANK YOU</span></h1>
+      <div class="contact-info">
+        <p>포트폴리오 영상들을 끝까지 시청해 주셔서 감사합니다.<br>새로운 시도나 멋진 영상 프로젝트가 있다면 언제든지 편하게 메일 남겨주세요!</p>
+        <p><strong>Email:</strong> jaeyong17@naver.com</p>
+      </div>
+      
+      <div class="contact-actions">
+        <a rel="noopener" target="_blank" href="https://www.youtube.com/@JoJaeng" class="contact-btn contact-btn-outline">YouTube 채널 구경하기</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">J Portfolio</div>
+  <div class="footer-copy">© 2026 Cho Jae Young. All rights reserved.</div>
+  <div class="footer-links">
+    <a href="#hero">Top</a>
+  </div>
+</footer>
+
+<!-- Video Modal -->
+<div id="videoModal" class="video-modal">
+  <div class="video-modal-bg"></div>
+  <div class="video-modal-content">
+    <button class="video-close" id="videoClose">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+    </button>
+    <div class="video-wrapper">
+      <iframe id="videoIframe" src="" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+    </div>
+  </div>
+</div>
+
+<!-- App Script -->
+<script src="app.js"></script>
+</body>
+</html>
